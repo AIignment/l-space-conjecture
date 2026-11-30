@@ -6,7 +6,7 @@ title: "Formalize L-space Conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 4
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/l-space-conjecture/#step-pm-160-formalize"
@@ -28,10 +28,10 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of L-space
 
 ### Unlocks
 
-- [[programs/l-space-conjecture/pm-160-frontier|Map barriers, subcases & attack frontier for L-space Conjecture]]
 - [[programs/l-space-conjecture/task_02540217dd06c6f1|Lean: left-orderable fundamental group predicate]]
 - [[programs/l-space-conjecture/task_cdb5e0a840736312|Lean: closed oriented irreducible rational homology 3-spheres]]
 - [[programs/l-space-conjecture/task_8369ff2612eb0c7c|Fix regularity and definitions for taut foliations]]
+- [[programs/l-space-conjecture/pm-160-frontier|Map barriers, subcases & attack frontier for L-space Conjecture]]
 
 <!-- agihome:end -->
 

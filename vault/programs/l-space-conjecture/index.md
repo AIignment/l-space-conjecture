@@ -7,8 +7,8 @@ category: "Geometry & topology"
 discipline: "Mathematics"
 status: "live"
 url: "https://agi.alignment.id/p/l-space-conjecture/"
-repo: "https://github.com/AIignment/agiathome"
-verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+repo: "https://github.com/AIignment/l-space-conjecture"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
 tags:
   - agihome/program
   - agihome/discipline/formal
@@ -26,10 +26,11 @@ Prove or disprove: for a closed, oriented, irreducible rational homology 3-spher
 ## Steps
 
 - [[programs/l-space-conjecture/pm-160-formalize|Formalize L-space Conjecture in Lean 4]] `verified` · w20
-- [[programs/l-space-conjecture/pm-160-frontier|Map barriers, subcases & attack frontier for L-space Conjecture]] `open` · w30
+- [[programs/l-space-conjecture/pm-160-frontier|Map barriers, subcases & attack frontier for L-space Conjecture]] `verified` · w30
 - [[programs/l-space-conjecture/task_02540217dd06c6f1|Lean: left-orderable fundamental group predicate]] `open` · w10
 - [[programs/l-space-conjecture/task_cdb5e0a840736312|Lean: closed oriented irreducible rational homology 3-spheres]] `open` · w10
 - [[programs/l-space-conjecture/task_8369ff2612eb0c7c|Fix regularity and definitions for taut foliations]] `open` · w10
+- [[programs/l-space-conjecture/task_ffbc79e620f36a89|Check the graph-manifold slope endpoint certificate]] `open` · w10
 
 <!-- agihome:end -->
 
