@@ -30,8 +30,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of L-space
 
 - [[programs/l-space-conjecture/task_02540217dd06c6f1|Lean: left-orderable fundamental group predicate]]
 - [[programs/l-space-conjecture/task_cdb5e0a840736312|Lean: closed oriented irreducible rational homology 3-spheres]]
-- [[programs/l-space-conjecture/task_8369ff2612eb0c7c|Fix regularity and definitions for taut foliations]]
 - [[programs/l-space-conjecture/pm-160-frontier|Map barriers, subcases & attack frontier for L-space Conjecture]]
+- [[programs/l-space-conjecture/task_8369ff2612eb0c7c|Fix regularity and definitions for taut foliations]]
 
 <!-- agihome:end -->
 
